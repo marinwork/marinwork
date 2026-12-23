@@ -1,16 +1,26 @@
-## Hi there 👋
+<h1 align="center">Hello, I'm Marin.</h1>
+<p align="center"><strong>Building modern, reliable digital experiences.</strong></p>
+<p align="center">Cambodia · Web Development · Data · Cloud</p>
 
-<!--
-**marinwork/marinwork** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Focus areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Web development** — thoughtful, responsive interfaces and practical applications.
+- **Backend & databases** — structured data, reliable APIs and secure access.
+- **Cloud & deployment** — maintainable delivery, performance and production readiness.
+- **UI/UX** — clear, accessible and user-friendly digital experiences.
+
+### Technology stack
+
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | `React` · `TypeScript` |
+| Backend & data | `Node.js` · `Supabase` · `PostgreSQL` |
+| Cloud & delivery | `Google Cloud` · `Vercel` · `GitHub` |
+
+### Development principles
+
+**Clean architecture** · **Security** · **Performance** · **Scalability**
+
+<p align="center"><sub>Build with purpose. Improve continuously.</sub></p>
